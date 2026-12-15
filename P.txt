@@ -3,7 +3,7 @@ docker run -d --name devops-api -p 4000:3000 anilkumarbh/abh-json:1.0
 
 http://localhost:4000/posts
 
-pm.test("status 200", ()=> pm.response(200));
+pm.test("status 200", ()=> pm.response.to.have.status(200));
 
 {
     "title": "Devops Lab Exam",
